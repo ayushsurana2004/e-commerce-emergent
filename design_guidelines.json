@@ -1,0 +1,125 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "E1_Fashion_Store",
+      "tone": "Warm, Organic, Sophisticated, Trustworthy",
+      "archetype": "Organic & Earthy",
+      "principles": [
+        "Fusion over Imitation: Mix editorial magazine layouts with e-commerce functionality",
+        "Emotion First: Every interaction should feel warm and welcoming",
+        "Content is King: Large, high-quality imagery takes precedence over UI chrome",
+        "Negative Space: Generous padding to create a luxury feel"
+      ]
+    },
+    "typography": {
+      "headings": {
+        "font_family": "Playfair Display, serif",
+        "weights": ["400", "600", "700"],
+        "usage": "All section titles, hero text, and product names",
+        "letter_spacing": "tracking-tight"
+      },
+      "body": {
+        "font_family": "Manrope, sans-serif",
+        "weights": ["400", "500"],
+        "usage": "Descriptions, UI elements, buttons, navigation",
+        "letter_spacing": "tracking-normal"
+      },
+      "mono": {
+        "font_family": "JetBrains Mono, monospace",
+        "usage": "Order IDs, technical specs, small labels"
+      }
+    },
+    "colors": {
+      "theme": "light",
+      "palette": {
+        "background": "hsl(35 30% 98%)", 
+        "foreground": "hsl(25 10% 15%)", 
+        "primary": "hsl(28 65% 45%)", 
+        "primary_foreground": "hsl(35 30% 98%)",
+        "secondary": "hsl(35 20% 90%)", 
+        "secondary_foreground": "hsl(25 10% 15%)",
+        "muted": "hsl(35 15% 94%)", 
+        "muted_foreground": "hsl(25 5% 45%)",
+        "accent": "hsl(140 25% 40%)", 
+        "accent_foreground": "hsl(0 0% 100%)",
+        "border": "hsl(35 15% 85%)",
+        "input": "hsl(35 15% 85%)",
+        "card": "hsl(0 0% 100%)",
+        "card_foreground": "hsl(25 10% 15%)",
+        "destructive": "hsl(0 65% 50%)",
+        "destructive_foreground": "hsl(0 0% 98%)"
+      },
+      "notes": "Background is a very warm cream/off-white. Primary is a rich terracotta/sienna. Accent is a deep organic sage green."
+    },
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-20 md:py-32",
+      "element_gap": "gap-6 md:gap-8"
+    },
+    "components": {
+      "buttons": {
+        "style": "rounded-full px-8 py-6 font-medium transition-all duration-300 hover:scale-105 active:scale-95",
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80"
+      },
+      "cards": {
+        "style": "bg-card border-none shadow-sm hover:shadow-md transition-shadow duration-300 rounded-xl overflow-hidden",
+        "product_card": "group relative aspect-[3/4] overflow-hidden bg-muted"
+      },
+      "inputs": {
+        "style": "rounded-lg border-border bg-white/50 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
+      }
+    },
+    "layout_strategies": {
+      "landing_page": "Asymmetrical 'Bento' grid. Hero section should not be a full-screen banner but a split layout or overlapping elements.",
+      "product_list": "Masonry or varied grid (some items span 2 cols) to break monotony.",
+      "product_detail": "Split screen: Sticky image gallery on left (60%), scrollable details on right (40%)."
+    },
+    "assets": {
+      "images": {
+        "hero": [
+          {
+            "url": "https://images.unsplash.com/photo-1762110109685-41659a1a6eed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwbW9kZWwlMjB3YXJtJTIwc3VubGlnaHQlMjBvdXRkb29yJTIwYWVzdGhldGljfGVufDB8fHx8MTc2ODk2NDY2N3ww&ixlib=rb-4.1.0&q=85",
+            "alt": "Woman in field with warm sunlight",
+            "category": "hero_main"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1762110110500-c2f334b63e94?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxmYXNoaW9uJTIwbW9kZWwlMjB3YXJtJTIwc3VubGlnaHQlMjBvdXRkb29yJTIwYWVzdGhldGljfGVufDB8fHx8MTc2ODk2NDY2N3ww&ixlib=rb-4.1.0&q=85",
+            "alt": "Fashion model sitting on chair outdoors",
+            "category": "hero_secondary"
+          }
+        ],
+        "products": [
+          {
+            "url": "https://images.unsplash.com/photo-1580682312385-e94d8de1cf3c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwY2xvdGhpbmclMjByYWNrJTIwYmVpZ2UlMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzY4OTY0NjY5fDA&ixlib=rb-4.1.0&q=85",
+            "alt": "Minimalist clothing rack",
+            "category": "category_banner"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1581020602772-1625db29dc00?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxzdHlsaXNoJTIwd29tYW4lMjBzdW1tZXIlMjBkcmVzcyUyMGZhc2hpb258ZW58MHx8fHwxNzY4OTY0NjcwfDA&ixlib=rb-4.1.0&q=85",
+            "alt": "Woman in blue floral dress",
+            "category": "product_dress"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1731752486145-afa91c635601?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxzdHlsaXNoJTIwd29tYW4lMjBzdW1tZXIlMjBkcmVzcyUyMGZhc2hpb258ZW58MHx8fHwxNzY4OTY0NjcwfDA&ixlib=rb-4.1.0&q=85",
+            "alt": "Woman in silver dress",
+            "category": "product_dress_2"
+          }
+        ]
+      },
+      "icons": "Use 'lucide-react' for all UI icons. Use thin stroke width (1.5px) for elegance."
+    }
+  },
+  "implementation_instructions": {
+    "step_1_setup": "Update /app/frontend/src/index.css with the new HSL color values defined in 'colors.palette'. Ensure fonts are imported (Playfair Display, Manrope).",
+    "step_2_components": "Customize Shadcn components in /app/frontend/src/components/ui to match the 'rounded-full' and 'warm' aesthetic. Remove default sharp edges.",
+    "step_3_layout": "Build the Landing Page using the 'Bento' grid strategy. Avoid simple rows.",
+    "step_4_product_page": "Implement the split-screen product detail view.",
+    "universal_rules": [
+      "Do NOT use gradients for backgrounds, use solid warm colors or subtle grain textures.",
+      "Ensure all text has sufficient contrast against the warm backgrounds.",
+      "Use 'data-testid' on all interactive elements.",
+      "Add 'hover:scale-105' transitions to product images."
+    ]
+  }
+}
